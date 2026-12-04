@@ -1,2 +1,2 @@
 # sample-rule-repo
-asdsadsa asdsad
+asdsadsa asdsad asdsadsa
